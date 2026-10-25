@@ -1,0 +1,386 @@
+/* Demfilz Advanced Menus: Appearance > Menus item panel. */
+.dadm-fields {
+	margin: 10px 0 6px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #fff;
+	clear: both;
+}
+
+.dadm-fields-bar {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 10px;
+	background: #f6f7f7;
+	border-radius: 6px;
+}
+
+.dadm-fields-body:not([hidden]) ~ .dadm-fields-bar,
+.dadm-fields.is-open .dadm-fields-bar {
+	border-radius: 6px 6px 0 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.dadm-fields-brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-weight: 600;
+	color: #1d2327;
+	white-space: nowrap;
+}
+
+.dadm-fields-brand .dadm-svg {
+	width: 16px;
+	height: 16px;
+	color: #4338ca;
+}
+
+.dadm-fields-summary {
+	flex: 1;
+	color: #646970;
+	font-size: 12px;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.dadm-fields-toggle {
+	text-decoration: none;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.dadm-fields-body {
+	padding: 10px 12px 4px;
+}
+
+.dadm-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: 0 0 10px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.dadm-tab-btn {
+	appearance: none;
+	background: none;
+	border: 0;
+	border-bottom: 2px solid transparent;
+	padding: 6px 8px;
+	margin-bottom: -1px;
+	cursor: pointer;
+	color: #50575e;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.dadm-tab-btn:hover {
+	color: #1d2327;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-tab-btn:focus-visible {
+	color: #1d2327;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-tab-btn:focus-visible {
+	box-shadow: 0 0 0 2px #2271b1;
+	border-radius: 3px;
+}
+
+.dadm-tab-btn.is-active {
+	color: #4338ca;
+	border-bottom-color: #4338ca;
+}
+
+.dadm-tab-panel {
+	display: none;
+}
+
+.dadm-tab-panel.is-active {
+	display: block;
+}
+
+.dadm-row {
+	margin: 0 0 10px;
+}
+
+.dadm-row > label:first-child,
+.dadm-row-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	color: #1d2327;
+	margin-bottom: 3px;
+}
+
+.dadm-row select,
+.dadm-row input[type="text"],
+.dadm-row input[type="number"],
+.dadm-row input[type="datetime-local"] {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.dadm-row-2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px;
+}
+
+.dadm-row-2 > label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.dadm-row-2 > label > select,
+.dadm-row-2 > label > input {
+	margin-top: 3px;
+	font-weight: 400;
+}
+
+.dadm-icon-row,
+.dadm-image-row {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.dadm-icon-preview {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+	color: #1d2327;
+	font-size: 22px;
+}
+
+.dadm-icon-preview.is-empty {
+	font-size: 11px;
+	color: #787c82;
+}
+
+.dadm-icon-preview img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+}
+
+.dadm-icon-preview .dadm-svg {
+	width: 22px;
+	height: 22px;
+}
+
+.dadm-col-image-preview {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 72px;
+	height: 56px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	background: #f6f7f7;
+	color: #787c82;
+	font-size: 11px;
+	overflow: hidden;
+}
+
+.dadm-col-image-preview img {
+	max-width: 100%;
+	max-height: 100%;
+	object-fit: cover;
+}
+
+.dadm-roles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+}
+
+.dadm-roles .dadm-row-label {
+	width: 100%;
+}
+
+.dadm-role {
+	font-size: 12px;
+}
+
+.dadm-fields .description {
+	font-size: 12px;
+	color: #646970;
+}
+
+/* Depth aware sections: the menu editor tags each item with its depth. */
+.dadm-mega-fields,
+.dadm-col-fields,
+.dadm-mega-note {
+	display: none;
+}
+
+.menu-item-depth-0 .dadm-mega-fields {
+	display: block;
+}
+
+.menu-item-depth-1 .dadm-col-fields {
+	display: block;
+}
+
+.menu-item-depth-2 .dadm-mega-note,
+.menu-item-depth-3 .dadm-mega-note,
+.menu-item-depth-4 .dadm-mega-note,
+.menu-item-depth-5 .dadm-mega-note {
+	display: block;
+}
+
+/* Icon picker dialog. */
+.dadm-picker {
+	position: fixed;
+	inset: 0;
+	z-index: 160000;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.dadm-picker[hidden] {
+	display: none;
+}
+
+.dadm-picker-backdrop {
+	position: absolute;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.55);
+}
+
+.dadm-picker-panel {
+	position: relative;
+	width: min(720px, 94vw);
+	max-height: 86vh;
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	border-radius: 8px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.dadm-picker-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 14px 18px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.dadm-picker-head h2 {
+	margin: 0;
+	font-size: 16px;
+}
+
+.dadm-picker-close {
+	appearance: none;
+	background: none;
+	border: 0;
+	cursor: pointer;
+	font-size: 20px;
+	color: #50575e;
+	display: inline-flex;
+	padding: 4px;
+	border-radius: 4px;
+}
+
+.dadm-picker-close:focus-visible {
+	outline: 2px solid #2271b1;
+}
+
+.dadm-picker-tools {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	align-items: center;
+	padding: 12px 18px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.dadm-picker-tools input[type="search"] {
+	flex: 1;
+	min-width: 180px;
+}
+
+.dadm-picker-groups .button.is-active {
+	background: #4338ca;
+	border-color: #4338ca;
+	color: #fff;
+}
+
+.dadm-picker-grid {
+	overflow: auto;
+	padding: 14px 18px 18px;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+	gap: 8px;
+}
+
+.dadm-picker-icon {
+	appearance: none;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 10px 4px 8px;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	color: #1d2327;
+	font-size: 11px;
+	line-height: 1.2;
+	text-align: center;
+}
+
+.dadm-picker-icon .dadm-svg {
+	width: 24px;
+	height: 24px;
+}
+
+.dadm-picker-icon:hover {
+	border-color: #4338ca;
+	background: #eef2ff;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-picker-icon:focus-visible {
+	border-color: #4338ca;
+	background: #eef2ff;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-picker-icon[aria-selected="true"] {
+	border-color: #4338ca;
+	background: #4338ca;
+	color: #fff;
+}
+
+.dadm-picker-icon[hidden] {
+	display: none;
+}
+
+.dadm-picker-empty {
+	grid-column: 1 / -1;
+	margin: 0;
+	color: #646970;
+}

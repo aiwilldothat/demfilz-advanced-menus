@@ -1,0 +1,125 @@
+/* Demfilz Advanced Menus: settings screen. */
+.dadm-wrap {
+	max-width: 1040px;
+}
+
+.dadm-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.dadm-title .dadm-svg {
+	width: 26px;
+	height: 26px;
+	color: #4338ca;
+}
+
+.dadm-version {
+	font-size: 12px;
+	font-weight: 400;
+	color: #646970;
+	background: #f0f0f1;
+	border-radius: 999px;
+	padding: 2px 8px;
+}
+
+.dadm-lead {
+	font-size: 14px;
+	color: #50575e;
+	max-width: 760px;
+}
+
+.dadm-actions .button {
+	margin-right: 6px;
+}
+
+.dadm-nav-tabs {
+	margin-bottom: 0;
+}
+
+.dadm-panel {
+	display: none;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: 0;
+	padding: 4px 20px 16px;
+}
+
+.dadm-panel.is-active {
+	display: block;
+}
+
+.dadm-panel h2 {
+	font-size: 15px;
+	margin: 18px 0 4px;
+}
+
+.dadm-locations {
+	margin-top: 8px;
+	padding: 8px 12px;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+
+.dadm-inline {
+	display: inline-block;
+	margin: 2px 16px 2px 0;
+}
+
+.dadm-inline code {
+	font-size: 11px;
+}
+
+.dadm-inline-field {
+	display: inline-block;
+	margin: 4px 16px 4px 0;
+}
+
+.dadm-sub-fields {
+	margin: 8px 0;
+	padding: 8px 12px;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+
+.dadm-sub-fields[hidden] {
+	display: none;
+}
+
+.dadm-submit {
+	margin-top: 12px;
+}
+
+.dadm-help ul {
+	list-style: disc;
+	padding-left: 20px;
+}
+
+.dadm-help li {
+	margin-bottom: 6px;
+}
+
+.dadm-tools-extra {
+	margin-top: 16px;
+	border-top: 1px solid #c3c4c7;
+}
+
+.dadm-tool-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 16px;
+	margin-top: 8px;
+}
+
+.dadm-tool {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 12px 16px;
+	background: #f6f7f7;
+}
+
+.dadm-tool h3 {
+	margin: 4px 0 8px;
+	font-size: 14px;
+}

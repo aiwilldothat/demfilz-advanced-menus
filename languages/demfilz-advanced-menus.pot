@@ -1,0 +1,1430 @@
+# Copyright (C) 2026 Demfilz
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Demfilz Advanced Menus 1.0.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/demfilz-advanced-menus\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-06T22:10:36+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: demfilz-advanced-menus\n"
+
+#. Plugin Name of the plugin
+#: demfilz-advanced-menus.php
+msgid "Demfilz Advanced Menus"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: demfilz-advanced-menus.php
+msgid "https://demfilz.com/advanced-menus"
+msgstr ""
+
+#. Description of the plugin
+#: demfilz-advanced-menus.php
+msgid "Mega menus, icons, badges, visibility rules, a mobile off-canvas drawer, sticky headers, live search and product columns, all from the native menu editor. Works with any theme."
+msgstr ""
+
+#. Author of the plugin
+#: demfilz-advanced-menus.php
+msgid "Demfilz"
+msgstr ""
+
+#. Author URI of the plugin
+#: demfilz-advanced-menus.php
+msgid "https://demfilz.com"
+msgstr ""
+
+#. translators: %s: item or column type label
+#: admin/views/item-fields.php:64
+#, php-format
+msgid "%s (needs WooCommerce)"
+msgstr ""
+
+#: admin/views/item-fields.php:73
+#: admin/views/settings.php:34
+#: includes/class-dadm-admin.php:81
+#: includes/class-dadm-admin.php:82
+#: includes/class-dadm-customizer.php:74
+msgid "Advanced Menus"
+msgstr ""
+
+#: admin/views/item-fields.php:75
+#: admin/views/settings.php:256
+msgid "Options"
+msgstr ""
+
+#: admin/views/item-fields.php:79
+msgid "Icon and badge"
+msgstr ""
+
+#: admin/views/item-fields.php:80
+msgid "Visibility"
+msgstr ""
+
+#: admin/views/item-fields.php:81
+#: includes/class-dadm-item-meta.php:389
+#: includes/class-dadm-menu-editor.php:164
+msgid "Mega menu"
+msgstr ""
+
+#: admin/views/item-fields.php:82
+msgid "Type and content"
+msgstr ""
+
+#: admin/views/item-fields.php:87
+#: admin/views/settings.php:140
+#: includes/class-dadm-customizer.php:54
+#: includes/class-dadm-item-meta.php:108
+#: includes/class-dadm-menu-editor.php:161
+msgid "None"
+msgstr ""
+
+#: admin/views/item-fields.php:88
+msgid "Choose icon"
+msgstr ""
+
+#: admin/views/item-fields.php:89
+msgid "Use an image"
+msgstr ""
+
+#: admin/views/item-fields.php:90
+#: admin/views/item-fields.php:226
+msgid "Remove"
+msgstr ""
+
+#: admin/views/item-fields.php:95
+msgid "Icon position"
+msgstr ""
+
+#: admin/views/item-fields.php:99
+msgid "Badge text"
+msgstr ""
+
+#: admin/views/item-fields.php:100
+msgid "New"
+msgstr ""
+
+#: admin/views/item-fields.php:102
+msgid "Badge style"
+msgstr ""
+
+#: admin/views/item-fields.php:107
+msgid "Badge background"
+msgstr ""
+
+#: admin/views/item-fields.php:110
+msgid "Badge text colour"
+msgstr ""
+
+#: admin/views/item-fields.php:115
+msgid "Show the description under the label"
+msgstr ""
+
+#: admin/views/item-fields.php:116
+msgid "The text comes from this item's \"Description\" field above. If you cannot see that field, open Screen Options (top right) and tick Description."
+msgstr ""
+
+#: admin/views/item-fields.php:119
+msgid "Highlight"
+msgstr ""
+
+#: admin/views/item-fields.php:126
+msgid "Show to"
+msgstr ""
+
+#: admin/views/item-fields.php:130
+msgid "Only these roles (leave all unticked for any role)"
+msgstr ""
+
+#: admin/views/item-fields.php:135
+msgid "(role no longer exists)"
+msgstr ""
+
+#: admin/views/item-fields.php:139
+msgid "Device"
+msgstr ""
+
+#: admin/views/item-fields.php:143
+msgid "Show from"
+msgstr ""
+
+#: admin/views/item-fields.php:146
+msgid "Until"
+msgstr ""
+
+#: admin/views/item-fields.php:150
+msgid "Login and date rules remove the item on the server. Device rules hide it with CSS at the breakpoint set under Appearance > Advanced Menus. Dates use the site timezone."
+msgstr ""
+
+#: admin/views/item-fields.php:156
+msgid "Mega menu: show the child items as columns"
+msgstr ""
+
+#: admin/views/item-fields.php:159
+msgid "Columns"
+msgstr ""
+
+#: admin/views/item-fields.php:161
+msgid "Auto (fits every column and its span)"
+msgstr ""
+
+#: admin/views/item-fields.php:168
+msgid "Panel width"
+msgstr ""
+
+#: admin/views/item-fields.php:172
+msgid "Each child item becomes a column heading; its own children are the column links. To fill a column with products, categories, posts, an image, a pattern or custom content, open the child item and choose a column content type."
+msgstr ""
+
+#: admin/views/item-fields.php:175
+msgid "This item is a column when its parent is a mega menu. Otherwise these settings do nothing."
+msgstr ""
+
+#: admin/views/item-fields.php:177
+msgid "Column content"
+msgstr ""
+
+#: admin/views/item-fields.php:180
+msgid "Column span"
+msgstr ""
+
+#: admin/views/item-fields.php:185
+msgid "Hide the column heading"
+msgstr ""
+
+#: admin/views/item-fields.php:189
+msgid "Products"
+msgstr ""
+
+#: admin/views/item-fields.php:192
+#: admin/views/item-fields.php:206
+#: admin/views/item-fields.php:217
+msgid "How many"
+msgstr ""
+
+#: admin/views/item-fields.php:197
+msgid "Product category"
+msgstr ""
+
+#: admin/views/item-fields.php:198
+msgid "Choose a category"
+msgstr ""
+
+#: admin/views/item-fields.php:203
+msgid "Categories under"
+msgstr ""
+
+#: admin/views/item-fields.php:204
+msgid "Top level categories"
+msgstr ""
+
+#: admin/views/item-fields.php:210
+msgid "Lists product categories with their thumbnail and product count."
+msgstr ""
+
+#: admin/views/item-fields.php:214
+msgid "Category (optional)"
+msgstr ""
+
+#: admin/views/item-fields.php:215
+msgid "All categories"
+msgstr ""
+
+#: admin/views/item-fields.php:224
+msgid "No image"
+msgstr ""
+
+#: admin/views/item-fields.php:225
+msgid "Choose image"
+msgstr ""
+
+#: admin/views/item-fields.php:229
+msgid "The image links to this item's URL."
+msgstr ""
+
+#: admin/views/item-fields.php:233
+#: includes/class-dadm-item-meta.php:151
+msgid "Synced pattern"
+msgstr ""
+
+#: admin/views/item-fields.php:234
+msgid "Choose a pattern"
+msgstr ""
+
+#: admin/views/item-fields.php:235
+msgid "Build the content once under Appearance > Patterns (synced), then pick it here."
+msgstr ""
+
+#: admin/views/item-fields.php:239
+msgid "Enter the content under the \"Type and content\" tab (Custom content)."
+msgstr ""
+
+#: admin/views/item-fields.php:244
+msgid "Inside a column: mega menu options apply to top level items (the panel) and their direct children (the columns), not here."
+msgstr ""
+
+#: admin/views/item-fields.php:249
+msgid "Item type"
+msgstr ""
+
+#: admin/views/item-fields.php:251
+msgid "Search, Cart, Account, Custom content and Divider replace the link. Add such items as a Custom Link with # as the URL; the label is used where a label makes sense."
+msgstr ""
+
+#: admin/views/item-fields.php:255
+msgid "Search in"
+msgstr ""
+
+#: admin/views/item-fields.php:258
+msgid "Search style"
+msgstr ""
+
+#: admin/views/item-fields.php:265
+msgid "The cart item needs WooCommerce and stays hidden until it is active."
+msgstr ""
+
+#: admin/views/item-fields.php:269
+msgid "Show the cart contents in a dropdown"
+msgstr ""
+
+#: admin/views/item-fields.php:273
+msgid "No link (a heading that cannot be clicked)"
+msgstr ""
+
+#: admin/views/item-fields.php:276
+#: includes/class-dadm-item-meta.php:146
+msgid "Custom content"
+msgstr ""
+
+#: admin/views/item-fields.php:277
+msgid "HTML and shortcodes, for example [demfilz_menu id=&quot;5&quot;] or an image with a link."
+msgstr ""
+
+#: admin/views/item-fields.php:278
+msgid "Used by the \"Custom content\" item type and by \"Custom content\" columns."
+msgstr ""
+
+#: admin/views/settings.php:20
+msgid "Settings saved."
+msgstr ""
+
+#: admin/views/settings.php:21
+msgid "Settings imported."
+msgstr ""
+
+#: admin/views/settings.php:22
+msgid "Settings reset to the defaults."
+msgstr ""
+
+#: admin/views/settings.php:23
+msgid "That file could not be imported. Choose a JSON export made by this plugin."
+msgstr ""
+
+#: admin/views/settings.php:35
+msgid "Icons, badges, visibility rules and mega columns are set on each item under Appearance > Menus. This screen controls how menus behave site wide."
+msgstr ""
+
+#: admin/views/settings.php:37
+#: includes/class-dadm-admin.php:54
+msgid "Edit menus"
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Colours and shape (live preview)"
+msgstr ""
+
+#: admin/views/settings.php:48
+msgid "Settings sections"
+msgstr ""
+
+#: admin/views/settings.php:58
+msgid "Which menus get the extras"
+msgstr ""
+
+#: admin/views/settings.php:61
+msgid "Enhance theme menus"
+msgstr ""
+
+#: admin/views/settings.php:64
+msgid "Every menu the theme prints (recommended)"
+msgstr ""
+
+#: admin/views/settings.php:65
+msgid "Only the locations ticked below"
+msgstr ""
+
+#: admin/views/settings.php:66
+msgid "None: no extras in theme menus (login and date rules still apply). Shortcodes, blocks, widgets and the drawer keep everything."
+msgstr ""
+
+#: admin/views/settings.php:75
+msgid "The active theme registers no menu locations."
+msgstr ""
+
+#: admin/views/settings.php:81
+msgid "Mega menu depth"
+msgstr ""
+
+#: admin/views/settings.php:83
+msgid "When a theme prints a menu two levels deep, allow three levels for menus that contain a mega item"
+msgstr ""
+
+#: admin/views/settings.php:84
+msgid "Mega columns need three levels: the panel item, the column headings and the column links."
+msgstr ""
+
+#: admin/views/settings.php:88
+msgid "Submenu indicators"
+msgstr ""
+
+#: admin/views/settings.php:90
+msgid "Add a small arrow to items with a submenu in theme menus"
+msgstr ""
+
+#: admin/views/settings.php:91
+msgid "Switch off if your theme already draws its own arrows."
+msgstr ""
+
+#: admin/views/settings.php:95
+msgid "Submenu toggle buttons"
+msgstr ""
+
+#: admin/views/settings.php:98
+msgid "Only in menus this plugin renders (drawer, shortcode, block, widget)"
+msgstr ""
+
+#: admin/views/settings.php:99
+msgid "Also in theme menus"
+msgstr ""
+
+#: admin/views/settings.php:100
+msgid "Never"
+msgstr ""
+
+#: admin/views/settings.php:102
+msgid "A toggle button lets keyboard and touch users open a submenu without following the parent link."
+msgstr ""
+
+#: admin/views/settings.php:109
+msgid "How submenus open"
+msgstr ""
+
+#: admin/views/settings.php:112
+msgid "Mobile breakpoint (px)"
+msgstr ""
+
+#: admin/views/settings.php:115
+msgid "Below this width mega panels become nested lists, device rules switch and the drawer button shows when set to mobile only."
+msgstr ""
+
+#: admin/views/settings.php:119
+msgid "Open submenus on"
+msgstr ""
+
+#: admin/views/settings.php:122
+msgid "Hover (click on touch screens)"
+msgstr ""
+
+#: admin/views/settings.php:123
+msgid "Click"
+msgstr ""
+
+#: admin/views/settings.php:128
+msgid "Hover delay (ms)"
+msgstr ""
+
+#: admin/views/settings.php:131
+msgid "A short delay stops panels flashing open as the pointer crosses the menu."
+msgstr ""
+
+#: admin/views/settings.php:135
+msgid "Animation"
+msgstr ""
+
+#: admin/views/settings.php:138
+msgid "Fade"
+msgstr ""
+
+#: admin/views/settings.php:139
+msgid "Slide up"
+msgstr ""
+
+#: admin/views/settings.php:142
+msgid "Visitors who ask for reduced motion never see animations."
+msgstr ""
+
+#: admin/views/settings.php:149
+msgid "Off-canvas drawer"
+msgstr ""
+
+#: admin/views/settings.php:152
+msgid "Drawer"
+msgstr ""
+
+#: admin/views/settings.php:154
+msgid "Enable the slide in drawer"
+msgstr ""
+
+#: admin/views/settings.php:158
+msgid "Menu to show"
+msgstr ""
+
+#: admin/views/settings.php:161
+#: includes/class-dadm-widget.php:102
+#: blocks/menu-block.js:50
+msgid "Select a menu"
+msgstr ""
+
+#: admin/views/settings.php:167
+msgid "Create a menu under Appearance > Menus first."
+msgstr ""
+
+#: admin/views/settings.php:172
+msgid "Slides in from"
+msgstr ""
+
+#: admin/views/settings.php:175
+msgid "Right"
+msgstr ""
+
+#: admin/views/settings.php:176
+msgid "Left"
+msgstr ""
+
+#: admin/views/settings.php:178
+msgid "Width (px)"
+msgstr ""
+
+#: admin/views/settings.php:182
+msgid "Floating button"
+msgstr ""
+
+#: admin/views/settings.php:185
+msgid "Show a floating button"
+msgstr ""
+
+#: admin/views/settings.php:186
+msgid "No floating button (I will place my own)"
+msgstr ""
+
+#: admin/views/settings.php:189
+msgid "Position"
+msgstr ""
+
+#: admin/views/settings.php:193
+msgid "Top right"
+msgstr ""
+
+#: admin/views/settings.php:194
+msgid "Top left"
+msgstr ""
+
+#: admin/views/settings.php:195
+msgid "Bottom right"
+msgstr ""
+
+#: admin/views/settings.php:196
+msgid "Bottom left"
+msgstr ""
+
+#: admin/views/settings.php:204
+msgid "Label"
+msgstr ""
+
+#: admin/views/settings.php:204
+#: includes/class-dadm-offcanvas.php:41
+#: blocks/menu-block.js:62
+#: blocks/menu-block.js:76
+msgid "Menu"
+msgstr ""
+
+#: admin/views/settings.php:205
+msgid "Only below the mobile breakpoint"
+msgstr ""
+
+#: admin/views/settings.php:207
+msgid "Most themes already have a menu button on phones. Reuse it below, or open the drawer from any element with the attribute data-dadm-open, the [demfilz_menu_button] shortcode or the block set to \"Drawer button\"."
+msgstr ""
+
+#: admin/views/settings.php:211
+msgid "Reuse the theme's menu button"
+msgstr ""
+
+#: admin/views/settings.php:214
+msgid "A CSS selector for the theme's own menu button, for example .menu-toggle or #mobile-menu-button. Clicks on it open this drawer instead of the theme's menu, so you can switch the floating button off."
+msgstr ""
+
+#: admin/views/settings.php:218
+msgid "Inside the drawer"
+msgstr ""
+
+#: admin/views/settings.php:220
+msgid "Site logo or name"
+msgstr ""
+
+#: admin/views/settings.php:221
+msgid "Search box"
+msgstr ""
+
+#: admin/views/settings.php:222
+msgid "Account link (log in, or my account)"
+msgstr ""
+
+#: admin/views/settings.php:223
+msgid "Cart link with count (WooCommerce)"
+msgstr ""
+
+#: admin/views/settings.php:230
+#: includes/class-dadm-admin.php:198
+msgid "Sticky header"
+msgstr ""
+
+#: admin/views/settings.php:233
+msgid "Sticky"
+msgstr ""
+
+#: admin/views/settings.php:234
+msgid "Keep the header on screen while scrolling"
+msgstr ""
+
+#: admin/views/settings.php:237
+msgid "Header selector"
+msgstr ""
+
+#: admin/views/settings.php:245
+msgid "A CSS selector for the element to stick, for example #masthead, header.site-header or .dadm-nav. The first match is used. Right click your header and choose Inspect to find its id or class. If the theme already keeps its header on screen, leave this off: elements that are already sticky or fixed are skipped."
+msgstr ""
+
+#: admin/views/settings.php:249
+msgid "Top offset (px)"
+msgstr ""
+
+#: admin/views/settings.php:252
+msgid "The admin bar is added automatically when it is shown."
+msgstr ""
+
+#: admin/views/settings.php:258
+msgid "Add the class dadm-shrink after scrolling 80px (style it in your CSS)"
+msgstr ""
+
+#: admin/views/settings.php:259
+msgid "Also sticky below the mobile breakpoint"
+msgstr ""
+
+#: admin/views/settings.php:260
+msgid "While stuck the element has the class dadm-stuck and a placeholder keeps the page from jumping."
+msgstr ""
+
+#: admin/views/settings.php:267
+msgid "Search items"
+msgstr ""
+
+#: admin/views/settings.php:270
+msgid "Live results"
+msgstr ""
+
+#: admin/views/settings.php:271
+msgid "Show matching pages, posts and products while typing"
+msgstr ""
+
+#: admin/views/settings.php:274
+msgid "Search these types"
+msgstr ""
+
+#: admin/views/settings.php:280
+msgid "Used when an item searches \"Everything\". Product and post scopes are fixed."
+msgstr ""
+
+#: admin/views/settings.php:284
+msgid "Limits"
+msgstr ""
+
+#: admin/views/settings.php:286
+msgid "Minimum characters"
+msgstr ""
+
+#: admin/views/settings.php:287
+msgid "Maximum results"
+msgstr ""
+
+#: admin/views/settings.php:294
+#: includes/class-dadm-admin.php:200
+msgid "Tools"
+msgstr ""
+
+#: admin/views/settings.php:297
+msgid "Product column cache (minutes)"
+msgstr ""
+
+#: admin/views/settings.php:300
+msgid "Product lists in mega columns are cached for this long and refreshed whenever a product is saved. 0 disables the cache."
+msgstr ""
+
+#: admin/views/settings.php:304
+msgid "Uninstall"
+msgstr ""
+
+#: admin/views/settings.php:305
+msgid "Keep menu item options and settings when the plugin is deleted"
+msgstr ""
+
+#: admin/views/settings.php:311
+msgid "Building a mega menu"
+msgstr ""
+
+#: admin/views/settings.php:314
+msgid "Under Appearance > Menus, give a top level item child items (the columns) and give those their own children (the links)."
+msgstr ""
+
+#: admin/views/settings.php:315
+msgid "On the top level item click Options, open the Mega menu tab, tick \"Mega menu\" and save."
+msgstr ""
+
+#: admin/views/settings.php:316
+msgid "On a column item choose a column content type to show products, product categories, posts, an image, a synced pattern or custom content instead of links."
+msgstr ""
+
+#: admin/views/settings.php:318
+msgid "Block theme?"
+msgstr ""
+
+#: admin/views/settings.php:318
+msgid "The plugin switches Appearance > Menus on for block themes. Build the menu there, then place it with the \"Advanced Menu\" block in your header template, or use the drawer, which works with every theme."
+msgstr ""
+
+#: admin/views/settings.php:320
+msgid "Placing menus"
+msgstr ""
+
+#: admin/views/settings.php:322
+msgid "Block:"
+msgstr ""
+
+#: admin/views/settings.php:322
+msgid "add \"Advanced Menu\" in the editor, pick a menu and a layout (horizontal, vertical or drawer button)."
+msgstr ""
+
+#: admin/views/settings.php:323
+msgid "Shortcodes:"
+msgstr ""
+
+#: admin/views/settings.php:325
+msgid "horizontal bar. Attributes: id or menu (slug), layout=\"horizontal|vertical\", sticky=\"1\", depth=\"0\", class=\"\", label=\"\"."
+msgstr ""
+
+#: admin/views/settings.php:326
+msgid "vertical list."
+msgstr ""
+
+#: admin/views/settings.php:327
+msgid "a button that opens the drawer."
+msgstr ""
+
+#: admin/views/settings.php:329
+msgid "Widget:"
+msgstr ""
+
+#: admin/views/settings.php:329
+msgid "\"Advanced Menu\" under Appearance > Widgets."
+msgstr ""
+
+#: admin/views/settings.php:330
+msgid "Drawer trigger:"
+msgstr ""
+
+#: admin/views/settings.php:330
+msgid "any element with the attribute"
+msgstr ""
+
+#: admin/views/settings.php:331
+msgid "Theme menus:"
+msgstr ""
+
+#: admin/views/settings.php:331
+msgid "pass dadm_skip => true to wp_nav_menu() to leave a specific menu alone, or dadm => true to force the extras on."
+msgstr ""
+
+#: admin/views/settings.php:332
+msgid "For developers"
+msgstr ""
+
+#: admin/views/settings.php:334
+msgid "(bool $visible, array $meta, object $item): override visibility rules."
+msgstr ""
+
+#: admin/views/settings.php:335
+msgid "(array $icons): add icons, each array( group, inner SVG on a 24 x 24 grid )."
+msgstr ""
+
+#: admin/views/settings.php:336
+msgid "(array $results, string $q, string $scope): change live search rows."
+msgstr ""
+
+#: admin/views/settings.php:337
+msgid "(string $html, array $meta, object $item): change a mega column body; the result is kses filtered."
+msgstr ""
+
+#: admin/views/settings.php:338
+msgid "(array $args, string $source, int $term): change the product column query."
+msgstr ""
+
+#: admin/views/settings.php:339
+msgid "(int $menu_id): actions that print inside the drawer."
+msgstr ""
+
+#: admin/views/settings.php:341
+msgid "Item options are stored in the _dadm post meta of each menu item. The REST route dadm/v1/search returns public, published content only."
+msgstr ""
+
+#: admin/views/settings.php:346
+msgid "Save settings"
+msgstr ""
+
+#: admin/views/settings.php:351
+msgid "Export, import and reset"
+msgstr ""
+
+#: admin/views/settings.php:354
+msgid "Export"
+msgstr ""
+
+#: admin/views/settings.php:355
+msgid "Download the settings and colours as JSON to reuse on another site."
+msgstr ""
+
+#: admin/views/settings.php:356
+msgid "Download JSON"
+msgstr ""
+
+#: admin/views/settings.php:359
+msgid "Import"
+msgstr ""
+
+#: admin/views/settings.php:364
+msgid "Import JSON"
+msgstr ""
+
+#: admin/views/settings.php:368
+msgid "Reset"
+msgstr ""
+
+#: admin/views/settings.php:369
+msgid "Put every setting and colour back to the defaults. Menu item options are kept."
+msgstr ""
+
+#: admin/views/settings.php:373
+msgid "Reset to defaults"
+msgstr ""
+
+#: includes/class-dadm-admin.php:52
+msgid "Advanced Menus is ready."
+msgstr ""
+
+#: includes/class-dadm-admin.php:53
+msgid "Open a menu item under Appearance > Menus and click \"Options\" for icons, badges, visibility rules and mega columns. The drawer, sticky header and search live under Appearance > Advanced Menus."
+msgstr ""
+
+#: includes/class-dadm-admin.php:55
+#: includes/class-dadm-admin.php:145
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dadm-admin.php:56
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-dadm-admin.php:66
+#: includes/class-dadm-admin.php:217
+#: includes/class-dadm-admin.php:243
+#: includes/class-dadm-admin.php:287
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: includes/class-dadm-admin.php:102
+#: includes/class-dadm-admin.php:169
+msgid "You do not have permission to manage these settings."
+msgstr ""
+
+#: includes/class-dadm-admin.php:131
+msgid "Reset every Advanced Menus setting to the defaults? Menu item options are kept."
+msgstr ""
+
+#: includes/class-dadm-admin.php:146
+msgid "Menus"
+msgstr ""
+
+#: includes/class-dadm-admin.php:182
+msgid "The drawer is enabled but has no menu. Choose one under Off-canvas > Menu to show."
+msgstr ""
+
+#: includes/class-dadm-admin.php:185
+msgid "The sticky header is enabled but has no selector. Enter one under Sticky header > Header selector."
+msgstr ""
+
+#: includes/class-dadm-admin.php:188
+msgid "Theme menus are set to \"only the locations ticked below\" but no location is ticked, so no theme menu gets the extras."
+msgstr ""
+
+#: includes/class-dadm-admin.php:195
+msgid "Theme menus"
+msgstr ""
+
+#: includes/class-dadm-admin.php:196
+msgid "Behaviour"
+msgstr ""
+
+#: includes/class-dadm-admin.php:197
+msgid "Off-canvas"
+msgstr ""
+
+#: includes/class-dadm-admin.php:199
+#: includes/class-dadm-offcanvas.php:119
+#: includes/class-dadm-special.php:246
+#: includes/class-dadm-special.php:259
+msgid "Search"
+msgstr ""
+
+#: includes/class-dadm-admin.php:201
+msgid "Help"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:32
+msgid "Accent colour (badges, highlights, active)"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:33
+msgid "Text on accent colour"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:34
+msgid "Panel background"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:35
+msgid "Panel text"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:36
+msgid "Panel muted text (descriptions, dates)"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:37
+msgid "Panel link hover background"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:38
+msgid "Drawer and dark panel background"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:39
+msgid "Drawer and dark panel text"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:41
+msgid "Panel colour scheme"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:44
+msgid "Light"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:45
+msgid "Dark"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:46
+msgid "Auto: match the visitor's system setting"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:49
+msgid "Panel corner radius (px)"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:51
+msgid "Panel shadow"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:55
+msgid "Soft"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:56
+msgid "Strong"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:59
+msgid "Panel font size (px)"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:60
+msgid "Badge corner radius (px)"
+msgstr ""
+
+#: includes/class-dadm-customizer.php:76
+msgid "Colours and shape of the menu panels, badges and drawer. Changes preview instantly."
+msgstr ""
+
+#: includes/class-dadm-frontend.php:138
+msgid "Open submenu"
+msgstr ""
+
+#: includes/class-dadm-frontend.php:139
+msgid "Close submenu"
+msgstr ""
+
+#: includes/class-dadm-frontend.php:140
+msgid "No matches. Press Enter to search the whole site."
+msgstr ""
+
+#: includes/class-dadm-frontend.php:141
+msgid "Searching"
+msgstr ""
+
+#. translators: %d: number of results
+#: includes/class-dadm-frontend.php:143
+#, php-format
+msgid "%d results"
+msgstr ""
+
+#: includes/class-dadm-frontend.php:144
+msgid "1 result"
+msgstr ""
+
+#. translators: %s: menu item label
+#: includes/class-dadm-frontend.php:647
+#, php-format
+msgid "Open submenu of %s"
+msgstr ""
+
+#: includes/class-dadm-icons.php:233
+msgid "General"
+msgstr ""
+
+#: includes/class-dadm-icons.php:234
+msgid "Shop"
+msgstr ""
+
+#: includes/class-dadm-icons.php:235
+msgid "Media"
+msgstr ""
+
+#: includes/class-dadm-icons.php:236
+msgid "Social"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:94
+msgid "Before the label"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:95
+msgid "After the label"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:96
+msgid "Above the label"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:97
+msgid "Icon only (label for screen readers)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:100
+msgid "Accent"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:101
+msgid "Green"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:102
+msgid "Amber"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:103
+msgid "Red"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:104
+msgid "Grey"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:105
+msgid "Custom colours"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:109
+msgid "Solid button"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:110
+msgid "Outline button"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:113
+msgid "Standard link"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:114
+msgid "Search form"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:115
+msgid "Cart (WooCommerce)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:116
+msgid "Account (login, logout, my account)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:117
+msgid "Custom content (HTML and shortcodes)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:118
+msgid "Divider"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:121
+msgid "Everything"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:122
+msgid "Products only"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:123
+msgid "Posts and pages only"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:126
+msgid "Inline field"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:127
+msgid "Icon that expands"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:130
+msgid "Everyone"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:131
+msgid "Logged in users"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:132
+msgid "Logged out visitors"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:135
+msgid "All devices"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:136
+msgid "Desktop only"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:137
+msgid "Mobile only"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:140
+msgid "Full width"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:141
+msgid "Menu width"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:142
+msgid "Fit content"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:145
+msgid "Links (the child items)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:147
+msgid "Products (WooCommerce)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:148
+msgid "Product categories (WooCommerce)"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:149
+msgid "Recent posts"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:150
+msgid "Image"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:154
+msgid "Most recent"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:155
+msgid "Featured products"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:156
+msgid "On sale"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:157
+msgid "Best selling"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:158
+msgid "From a category"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:378
+#: includes/class-dadm-menu-editor.php:162
+msgid "Icon"
+msgstr ""
+
+#. translators: %s: badge text
+#: includes/class-dadm-item-meta.php:382
+#, php-format
+msgid "Badge \"%s\""
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:396
+#: includes/class-dadm-menu-editor.php:165
+msgid "Visibility rules"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:399
+#: includes/class-dadm-menu-editor.php:166
+msgid "Highlighted"
+msgstr ""
+
+#: includes/class-dadm-item-meta.php:401
+#: includes/class-dadm-menu-editor.php:167
+msgid "No options set"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:159
+msgid "Choose an icon image"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:160
+msgid "Use this image"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:163
+msgid "Badge"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:168
+#: includes/class-dadm-menu-editor.php:225
+msgid "No icons match."
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:169
+msgid "Choose"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:205
+msgid "Choose an icon"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:206
+msgid "Close"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:209
+#: includes/class-dadm-menu-editor.php:210
+msgid "Search icons"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:211
+msgid "Icon groups"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:212
+msgid "All"
+msgstr ""
+
+#: includes/class-dadm-menu-editor.php:218
+msgid "Icons"
+msgstr ""
+
+#: includes/class-dadm-offcanvas.php:109
+msgid "Close menu"
+msgstr ""
+
+#: includes/class-dadm-offcanvas.php:155
+msgid "My account"
+msgstr ""
+
+#: includes/class-dadm-offcanvas.php:155
+#: includes/class-dadm-special.php:328
+#: includes/class-dadm-woo.php:121
+msgid "Log in"
+msgstr ""
+
+#: includes/class-dadm-offcanvas.php:159
+msgid "Cart"
+msgstr ""
+
+#: includes/class-dadm-shortcode.php:86
+msgid "Advanced Menus: choose a menu to display."
+msgstr ""
+
+#: includes/class-dadm-shortcode.php:149
+msgid "Advanced Menus: enable the off-canvas drawer under Appearance > Advanced Menus to use this button."
+msgstr ""
+
+#: includes/class-dadm-special.php:252
+msgid "Open search"
+msgstr ""
+
+#: includes/class-dadm-special.php:261
+msgid "Search results"
+msgstr ""
+
+#: includes/class-dadm-special.php:290
+msgid "Cart contents"
+msgstr ""
+
+#: includes/class-dadm-special.php:315
+msgid "Open account menu"
+msgstr ""
+
+#: includes/class-dadm-special.php:422
+msgid "Products need WooCommerce."
+msgstr ""
+
+#: includes/class-dadm-special.php:426
+msgid "No products match this column yet."
+msgstr ""
+
+#: includes/class-dadm-special.php:464
+msgid "No posts to show yet."
+msgstr ""
+
+#: includes/class-dadm-special.php:491
+msgid "Advanced Menus:"
+msgstr ""
+
+#: includes/class-dadm-special.php:502
+msgid "Product categories need WooCommerce."
+msgstr ""
+
+#: includes/class-dadm-special.php:514
+msgid "No product categories with products here yet."
+msgstr ""
+
+#: includes/class-dadm-special.php:551
+msgid "Choose a synced pattern for this column."
+msgstr ""
+
+#: includes/class-dadm-widget.php:21
+#: blocks/menu-block.js:32
+#: blocks/menu-block.js:104
+msgid "Advanced Menu"
+msgstr ""
+
+#: includes/class-dadm-widget.php:23
+msgid "A menu with icons, badges, visibility rules and mega columns."
+msgstr ""
+
+#: includes/class-dadm-widget.php:96
+msgid "Title:"
+msgstr ""
+
+#: includes/class-dadm-widget.php:100
+msgid "Menu:"
+msgstr ""
+
+#: includes/class-dadm-widget.php:109
+msgid "Layout:"
+msgstr ""
+
+#: includes/class-dadm-widget.php:111
+msgid "Vertical"
+msgstr ""
+
+#: includes/class-dadm-widget.php:112
+msgid "Horizontal"
+msgstr ""
+
+#. translators: %d: number of items in the cart
+#: includes/class-dadm-woo.php:84
+#, php-format
+msgid "%d item in the cart"
+msgid_plural "%d items in the cart"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dadm-woo.php:126
+msgid "Register"
+msgstr ""
+
+#: includes/class-dadm-woo.php:144
+msgid "Profile"
+msgstr ""
+
+#: includes/class-dadm-woo.php:149
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-dadm-woo.php:154
+msgid "Log out"
+msgstr ""
+
+#: blocks/menu-block.js:33
+msgid "A menu with icons, badges, visibility rules and mega columns, or a button that opens the drawer."
+msgstr ""
+
+#: blocks/menu-block.js:36
+msgid "menu"
+msgstr ""
+
+#: blocks/menu-block.js:36
+msgid "navigation"
+msgstr ""
+
+#: blocks/menu-block.js:36
+msgid "mega menu"
+msgstr ""
+
+#: blocks/menu-block.js:64
+msgid "Layout"
+msgstr ""
+
+#: blocks/menu-block.js:67
+msgid "Horizontal bar"
+msgstr ""
+
+#: blocks/menu-block.js:68
+msgid "Vertical list"
+msgstr ""
+
+#: blocks/menu-block.js:69
+msgid "Drawer button"
+msgstr ""
+
+#: blocks/menu-block.js:84
+msgid "Sticky while scrolling"
+msgstr ""
+
+#: blocks/menu-block.js:91
+msgid "Button label"
+msgstr ""
+
+#: blocks/menu-block.js:91
+msgid "Accessible label"
+msgstr ""
+
+#: blocks/menu-block.js:104
+msgid "Choose a menu in the block settings."
+msgstr ""

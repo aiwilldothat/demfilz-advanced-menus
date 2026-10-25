@@ -1,0 +1,1959 @@
+/*
+ * Demfilz Advanced Menus: front end styles.
+ * Colours and shape come from CSS custom properties printed by the plugin
+ * (edit them under Appearance > Customize > Advanced Menus).
+ */
+
+/* ------------------------------------------------------------------ */
+/* Utilities                                                           */
+/* ------------------------------------------------------------------ */
+.dadm-sr {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.dadm-svg {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	vertical-align: -0.15em;
+	flex-shrink: 0;
+}
+
+html.dadm-desktop .dadm-mobile-only,
+html.dadm-mobile .dadm-desktop-only {
+	display: none !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Item pieces (icons, badges, descriptions, highlights, dividers)     */
+/* ------------------------------------------------------------------ */
+.dadm-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	vertical-align: middle;
+	margin-right: 0.45em;
+	line-height: 1;
+	font-size: 1.1em;
+}
+
+.dadm-icon-after > a .dadm-icon,
+.dadm-icon-after > .dadm-cart-link .dadm-icon,
+.dadm-icon-after > .dadm-account-link .dadm-icon {
+	margin-right: 0;
+	margin-left: 0.45em;
+}
+
+.dadm-icon-only > a .dadm-icon {
+	margin: 0;
+}
+
+.dadm-icon-image img {
+	width: 1.5em;
+	height: 1.5em;
+	object-fit: contain;
+	display: block;
+	border-radius: 4px;
+}
+
+.dadm-icon-above > a {
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 0.25em;
+}
+
+.dadm-icon-above > a .dadm-icon {
+	margin: 0;
+	font-size: 1.4em;
+}
+
+.dadm-text {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.dadm-desc {
+	display: block;
+	font-size: 0.78em;
+	font-weight: 400;
+	line-height: 1.35;
+	color: inherit;
+	opacity: 0.72;
+	margin-top: 0.15em;
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+.dadm-badge {
+	display: inline-block;
+	vertical-align: middle;
+	margin-left: 0.45em;
+	padding: 0.32em 0.55em;
+	font-size: 0.62em;
+	font-weight: 700;
+	line-height: 1;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	border-radius: var(--dadm-badge-radius, 999px);
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	white-space: nowrap;
+}
+
+.dadm-badge-success {
+	background: #15803d;
+	color: #fff;
+}
+
+.dadm-badge-warning {
+	background: #f59e0b;
+	color: #111827;
+}
+
+.dadm-badge-danger {
+	background: #dc2626;
+	color: #fff;
+}
+
+.dadm-badge-neutral {
+	background: #6b7280;
+	color: #fff;
+}
+
+.dadm-menu li.dadm-hl-solid > a {
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	border-radius: 999px;
+	padding-left: 1em;
+	padding-right: 1em;
+}
+
+.dadm-menu li.dadm-hl-solid > a:hover,
+.dadm-menu li.dadm-hl-solid > a:focus {
+	color: var(--dadm-accent-text, #fff);
+	filter: brightness(1.08);
+}
+
+.dadm-menu li.dadm-hl-outline > a {
+	border: 2px solid var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent, #4338ca);
+	border-radius: 999px;
+	padding-left: 1em;
+	padding-right: 1em;
+}
+
+.dadm-menu li.dadm-hl-outline > a:hover,
+.dadm-menu li.dadm-hl-outline > a:focus {
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+}
+
+.dadm-menu li.dadm-hl-solid > a .dadm-badge,
+.dadm-menu li.dadm-hl-outline > a:hover .dadm-badge {
+	background: var(--dadm-accent-text, #fff);
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-arrow {
+	display: inline-flex;
+	margin-left: 0.3em;
+	font-size: 0.75em;
+	opacity: 0.7;
+	transition: transform 0.2s ease;
+	vertical-align: middle;
+}
+
+.dadm-menu li.dadm-open > a .dadm-arrow {
+	transform: rotate(180deg);
+}
+
+.dadm-menu li.dadm-nolink > a {
+	cursor: default;
+}
+
+.dadm-menu li.dadm-nolink > a[role="button"] {
+	cursor: pointer;
+}
+
+.dadm-divider-line {
+	display: inline-block;
+	width: 1px;
+	height: 1.3em;
+	margin: 0 0.6em;
+	background: currentColor;
+	opacity: 0.25;
+	vertical-align: middle;
+}
+
+.dadm-vertical .dadm-divider-line,
+.dadm-drawer .dadm-divider-line {
+	display: block;
+	width: auto;
+	height: 1px;
+	margin: 0.5em 0;
+}
+
+.dadm-content {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.dadm-content > p:last-child {
+	margin-bottom: 0;
+}
+
+.dadm-empty,
+.dadm-note {
+	margin: 0;
+	font-size: 0.85em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+/* Toggle buttons (keyboard and touch affordance for submenus). */
+.dadm-toggle {
+	appearance: none;
+	-webkit-appearance: none;
+	background: none;
+	border: 0;
+	padding: 0.25em;
+	margin: 0 0 0 0.15em;
+	color: inherit;
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.85em;
+	line-height: 1;
+	border-radius: 6px;
+	vertical-align: middle;
+	opacity: 0.75;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.dadm-toggle:hover {
+	opacity: 1;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-toggle:focus-visible {
+	opacity: 1;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-toggle:focus-visible {
+	box-shadow: 0 0 0 2px var(--dadm-accent, #4338ca);
+}
+
+.dadm-menu li.dadm-open > .dadm-toggle {
+	transform: rotate(180deg);
+}
+
+/* ------------------------------------------------------------------ */
+/* Desktop dropdown states in theme menus                              */
+/* ------------------------------------------------------------------ */
+html.dadm-desktop .dadm-menu li.dadm-open > .sub-menu,
+html.dadm-desktop .dadm-menu li.dadm-open > .dadm-panel {
+	display: block;
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	pointer-events: auto;
+}
+
+html.dadm-desktop.dadm-click .dadm-menu li:not(.dadm-open):hover > .sub-menu,
+html.dadm-desktop.dadm-nohover .dadm-menu li:not(.dadm-open):hover > .sub-menu {
+	display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Mega panels (desktop)                                               */
+/* ------------------------------------------------------------------ */
+.dadm-menu.dadm-has-mega {
+	position: relative;
+}
+
+html.dadm-desktop .dadm-menu > li.dadm-mega {
+	position: static;
+}
+
+html.dadm-desktop .dadm-menu > li.dadm-mega.dadm-mega-w-auto {
+	position: relative;
+}
+
+.dadm-mega-cols-1 { --dadm-cols: 1; }
+.dadm-mega-cols-2 { --dadm-cols: 2; }
+.dadm-mega-cols-3 { --dadm-cols: 3; }
+.dadm-mega-cols-4 { --dadm-cols: 4; }
+.dadm-mega-cols-5 { --dadm-cols: 5; }
+.dadm-mega-cols-6 { --dadm-cols: 6; }
+.dadm-mega-cols-7 { --dadm-cols: 7; }
+.dadm-mega-cols-8 { --dadm-cols: 8; }
+.dadm-mega-cols-9 { --dadm-cols: 9; }
+.dadm-mega-cols-10 { --dadm-cols: 10; }
+.dadm-mega-cols-11 { --dadm-cols: 11; }
+.dadm-mega-cols-12 { --dadm-cols: 12; }
+
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu {
+	display: grid;
+	grid-template-columns: repeat(var(--dadm-cols, 3), minmax(0, 1fr));
+	gap: 8px 32px;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	right: 0;
+	z-index: 1000;
+	margin: 0;
+	padding: 28px 32px 32px;
+	list-style: none;
+	text-align: left;
+	background: var(--dadm-panel-bg, #fff);
+	color: var(--dadm-panel-text, #1f2937);
+	border-radius: 0 0 var(--dadm-radius, 12px) var(--dadm-radius, 12px);
+	box-shadow: var(--dadm-shadow, 0 12px 32px rgba(15, 23, 42, 0.12));
+	font-size: var(--dadm-font-size, 15px);
+	line-height: 1.45;
+	visibility: hidden;
+	opacity: 0;
+	pointer-events: none;
+	transform: translateY(8px);
+	transition: opacity 0.18s ease, visibility 0.18s ease, transform 0.18s ease;
+	transition-delay: 0.15s;
+	width: auto;
+	min-width: 0;
+	max-width: none;
+	height: auto;
+	max-height: none;
+	overflow: visible;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega.dadm-mega-w-full > ul.sub-menu {
+	left: var(--dadm-full-left, 0);
+	right: auto;
+	width: var(--dadm-full-width, 100%);
+	border-radius: 0;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega.dadm-mega-w-auto > ul.sub-menu {
+	right: auto;
+	width: max-content;
+	min-width: 520px;
+	max-width: min(90vw, 1100px);
+	border-radius: var(--dadm-radius, 12px);
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega.dadm-mega-w-content > ul.sub-menu {
+	border-radius: var(--dadm-radius, 12px);
+}
+
+html.dadm-desktop:not(.dadm-click):not(.dadm-nohover) .dadm-menu li.dadm-mega:hover > ul.sub-menu,
+html.dadm-desktop .dadm-menu li.dadm-mega.dadm-open > ul.sub-menu {
+	visibility: visible;
+	opacity: 1;
+	pointer-events: auto;
+	transform: none;
+	transition-delay: var(--dadm-hover-delay, 150ms);
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega.dadm-open > ul.sub-menu {
+	transition-delay: 0s;
+}
+
+/* Columns. */
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu > li {
+	display: block;
+	position: static;
+	float: none;
+	width: auto;
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu > li.dadm-col-span-2 { grid-column: span 2; }
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu > li.dadm-col-span-3 { grid-column: span 3; }
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu > li.dadm-col-span-4 { grid-column: span 4; }
+
+.dadm-menu li.dadm-mega > ul.sub-menu > li > a,
+.dadm-col-title {
+	display: block;
+	margin: 0 0 0.6em;
+	padding: 0 0 0.5em;
+	font-size: 0.82em;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--dadm-panel-muted, #6b7280);
+	border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+	background: none;
+	white-space: normal;
+	line-height: 1.3;
+	text-decoration: none;
+}
+
+a.dadm-col-title:hover,
+.dadm-menu li.dadm-mega > ul.sub-menu > li > a:hover {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-menu li.dadm-mega > ul.sub-menu > li.dadm-col-notitle > a {
+	display: none;
+}
+
+.dadm-menu li.dadm-mega > ul.sub-menu > li > a .dadm-arrow,
+.dadm-menu li.dadm-mega > ul.sub-menu > li > .dadm-toggle {
+	display: none;
+}
+
+/* Third level: the column links, always visible inside an open panel. */
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu ul.sub-menu {
+	display: block;
+	position: static;
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	box-shadow: none;
+	background: none;
+	border: 0;
+	margin: 0;
+	padding: 0;
+	width: auto;
+	min-width: 0;
+	list-style: none;
+	pointer-events: auto;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu ul.sub-menu li {
+	display: block;
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu ul.sub-menu li > a {
+	display: flex;
+	align-items: center;
+	padding: 0.42em 0.6em;
+	margin: 0 -0.6em;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	color: var(--dadm-panel-text, #1f2937);
+	font-size: 1em;
+	font-weight: 500;
+	line-height: 1.35;
+	text-decoration: none;
+	background: none;
+	white-space: normal;
+	text-transform: none;
+	letter-spacing: 0;
+}
+
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu ul.sub-menu li > a:hover,
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu ul.sub-menu li > a:focus {
+	background: var(--dadm-panel-hover, #f3f4f6);
+	color: var(--dadm-accent, #4338ca);
+}
+
+/* ------------------------------------------------------------------ */
+/* Column bodies: products, posts, images, content                     */
+/* ------------------------------------------------------------------ */
+.dadm-col-body {
+	font-size: 0.95em;
+}
+
+.dadm-col-body:empty {
+	display: none;
+}
+
+.dadm-cats {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.dadm-cat a {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 0.35em 0;
+	color: inherit;
+	text-decoration: none;
+}
+
+.dadm-cat-thumb {
+	flex: 0 0 44px;
+	width: 44px;
+	height: 44px;
+	overflow: hidden;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	background: var(--dadm-panel-hover, #f3f4f6);
+}
+
+.dadm-cat-thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.dadm-cat-name {
+	flex: 1;
+	font-size: 0.92em;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.dadm-cat a:hover .dadm-cat-name {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-cat-count {
+	padding: 0.15em 0.55em;
+	border-radius: 999px;
+	background: var(--dadm-panel-hover, #f3f4f6);
+	font-size: 0.75em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-col-body-pattern img,
+.dadm-col-body-pattern video {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Inside desktop panels the plugin owns the colours; elsewhere (a theme's mobile menu,
+   the drawer, a vertical list) the column bodies inherit their surroundings. */
+.dadm-col-body a,
+.dadm-col-body a:visited,
+.dadm-menu li > .dadm-panel a,
+.dadm-menu li > ul.dadm-account-panel li > a {
+	color: inherit;
+	text-decoration: none;
+}
+
+html.dadm-desktop .dadm-menu li .dadm-col-body,
+html.dadm-desktop .dadm-menu li .dadm-col-body a,
+html.dadm-desktop .dadm-menu li .dadm-col-body a:visited,
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu .dadm-col-body a,
+html.dadm-desktop .dadm-menu li > .dadm-panel,
+html.dadm-desktop .dadm-menu li > .dadm-panel a,
+html.dadm-desktop .dadm-menu li > .dadm-panel a:visited,
+html.dadm-desktop .dadm-menu li > ul.dadm-account-panel li > a {
+	color: var(--dadm-panel-text, #1f2937);
+	text-decoration: none;
+}
+
+html.dadm-desktop .dadm-menu li .dadm-col-body a:hover,
+html.dadm-desktop .dadm-menu li.dadm-mega > ul.sub-menu .dadm-col-body a:hover,
+html.dadm-desktop .dadm-menu li > .dadm-panel a:hover,
+html.dadm-desktop .dadm-menu li > ul.dadm-account-panel li > a:hover {
+	color: var(--dadm-accent, #4338ca);
+}
+
+html.dadm-desktop .dadm-menu li .dadm-col-body .dadm-product-price,
+html.dadm-desktop .dadm-menu li .dadm-col-body .dadm-post-date,
+html.dadm-desktop .dadm-menu li .dadm-col-body .dadm-empty {
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+html.dadm-mobile .dadm-menu li .dadm-col-body .dadm-product-price,
+html.dadm-mobile .dadm-menu li .dadm-col-body .dadm-post-date,
+html.dadm-mobile .dadm-menu li .dadm-col-body .dadm-empty {
+	color: inherit;
+	opacity: 0.65;
+}
+
+.dadm-search-results,
+.dadm-search-results a.dadm-sr-item,
+.dadm-search-results a.dadm-sr-item:visited,
+.dadm-menu li .dadm-search-results a.dadm-sr-item,
+.dadm-menu li .dadm-search-results a.dadm-sr-item:visited {
+	color: var(--dadm-panel-text, #1f2937);
+	text-decoration: none;
+}
+
+.dadm-menu li .dadm-search-results a.dadm-sr-item:hover,
+.dadm-menu li .dadm-search-results a.dadm-sr-item.is-active {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-menu li .dadm-search-results .dadm-sr-meta,
+.dadm-menu li .dadm-search-results .dadm-sr-empty {
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+/* Drawer and vertical menus inherit their surroundings instead of the panel colours. */
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body a,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body a:visited,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body a:hover,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item > ul.dadm-account-panel li > a,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body a,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body a:visited,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item > ul.dadm-account-panel li > a {
+	color: inherit;
+}
+
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body a:hover,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body a:hover {
+	opacity: 0.8;
+}
+
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body .dadm-product-price,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body .dadm-post-date,
+.dadm-offcanvas ul.dadm-menu.dadm-drawer li.dadm-item .dadm-col-body .dadm-empty,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body .dadm-product-price,
+.dadm-nav ul.dadm-menu.dadm-vertical li.dadm-item .dadm-col-body .dadm-post-date {
+	color: inherit;
+	opacity: 0.65;
+}
+
+.dadm-products,
+.dadm-posts {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.dadm-products {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+	gap: 14px 12px;
+}
+
+.dadm-product a {
+	display: block;
+	color: inherit;
+	text-decoration: none;
+}
+
+.dadm-product-thumb {
+	display: block;
+	overflow: hidden;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.6);
+	background: var(--dadm-panel-hover, #f3f4f6);
+	aspect-ratio: 1 / 1;
+}
+
+.dadm-product-thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transition: transform 0.25s ease;
+}
+
+.dadm-product a:hover .dadm-product-thumb img {
+	transform: scale(1.04);
+}
+
+.dadm-product-name {
+	display: block;
+	margin-top: 0.5em;
+	font-size: 0.9em;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.dadm-product-price {
+	display: block;
+	font-size: 0.85em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-product-price del {
+	opacity: 0.6;
+	margin-right: 0.3em;
+}
+
+.dadm-post a {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0.4em 0;
+	color: inherit;
+	text-decoration: none;
+}
+
+.dadm-post-thumb {
+	flex: 0 0 56px;
+	width: 56px;
+	height: 56px;
+	overflow: hidden;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	background: var(--dadm-panel-hover, #f3f4f6);
+}
+
+.dadm-post-thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.dadm-post-title {
+	display: block;
+	font-size: 0.92em;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.dadm-post a:hover .dadm-post-title {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-post-date {
+	display: block;
+	font-size: 0.78em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-col-image {
+	display: block;
+	overflow: hidden;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.6);
+}
+
+.dadm-col-image img {
+	display: block;
+	width: 100%;
+	height: auto;
+	transition: transform 0.25s ease;
+}
+
+a.dadm-col-image:hover img {
+	transform: scale(1.03);
+}
+
+.dadm-col-body-content p {
+	margin: 0 0 0.8em;
+}
+
+.dadm-col-body-content p:last-child {
+	margin-bottom: 0;
+}
+
+.dadm-col-body-content img {
+	max-width: 100%;
+	height: auto;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.6);
+}
+
+/* ------------------------------------------------------------------ */
+/* Cart and account panels                                             */
+/* ------------------------------------------------------------------ */
+.dadm-menu li.dadm-has-panel {
+	position: relative;
+}
+
+.dadm-cart-link,
+.dadm-account-link {
+	display: inline-flex;
+	align-items: center;
+}
+
+.dadm-cart-count {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 1.5em;
+	height: 1.5em;
+	padding: 0 0.35em;
+	margin-left: 0.35em;
+	border-radius: 999px;
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	font-size: 0.68em;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.dadm-cart-count.dadm-cart-empty {
+	display: none;
+}
+
+.dadm-menu li > .dadm-panel {
+	position: absolute;
+	top: 100%;
+	right: 0;
+	z-index: 1000;
+	min-width: 300px;
+	margin: 0;
+	padding: 12px;
+	list-style: none;
+	background: var(--dadm-panel-bg, #fff);
+	color: var(--dadm-panel-text, #1f2937);
+	border-radius: var(--dadm-radius, 12px);
+	box-shadow: var(--dadm-shadow, 0 12px 32px rgba(15, 23, 42, 0.12));
+	font-size: var(--dadm-font-size, 15px);
+	text-align: left;
+	visibility: hidden;
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity 0.18s ease, visibility 0.18s ease, transform 0.18s ease;
+	transition-delay: 0.15s;
+}
+
+html.dadm-desktop:not(.dadm-click):not(.dadm-nohover) .dadm-menu li.dadm-has-panel:hover > .dadm-panel {
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	transition-delay: var(--dadm-hover-delay, 150ms);
+}
+
+.dadm-menu li.dadm-flip > .dadm-panel {
+	right: auto;
+	left: 0;
+}
+
+.dadm-account-panel li,
+.dadm-menu li > ul.dadm-account-panel li {
+	display: block;
+	margin: 0;
+	padding: 0;
+}
+
+.dadm-account-panel li > a,
+.dadm-menu li > ul.dadm-account-panel li > a {
+	display: block;
+	padding: 0.45em 0.7em;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	color: var(--dadm-panel-text, #1f2937);
+	text-decoration: none;
+	white-space: nowrap;
+	background: none;
+	font-size: 1em;
+}
+
+.dadm-account-panel li > a:hover,
+.dadm-menu li > ul.dadm-account-panel li > a:hover {
+	background: var(--dadm-panel-hover, #f3f4f6);
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-mini-cart ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.dadm-mini-cart .mini_cart_item {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 0.5em 0;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+	font-size: 0.92em;
+	line-height: 1.35;
+}
+
+.dadm-mini-cart .mini_cart_item img {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 6px;
+	margin: 0;
+	float: none;
+}
+
+.dadm-mini-cart .mini_cart_item > a:not(.remove) {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex: 1;
+	color: inherit;
+	text-decoration: none;
+}
+
+.dadm-mini-cart .remove {
+	order: 2;
+	margin-left: auto;
+	font-size: 1.1em;
+	line-height: 1;
+	text-decoration: none;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-mini-cart .quantity {
+	display: block;
+	font-size: 0.85em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-mini-cart .woocommerce-mini-cart__total {
+	display: flex;
+	justify-content: space-between;
+	margin: 0.8em 0 0;
+	font-weight: 700;
+}
+
+.dadm-mini-cart .woocommerce-mini-cart__buttons {
+	display: flex;
+	gap: 8px;
+	margin: 0.8em 0 0;
+}
+
+.dadm-mini-cart .woocommerce-mini-cart__buttons .button {
+	flex: 1;
+	text-align: center;
+	margin: 0;
+}
+
+.dadm-mini-cart .woocommerce-mini-cart__empty-message {
+	margin: 0.3em 0;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+/* ------------------------------------------------------------------ */
+/* Search                                                              */
+/* ------------------------------------------------------------------ */
+.dadm-search {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	margin: 0;
+	vertical-align: middle;
+}
+
+.dadm-search-field {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 3px 3px 14px;
+	border-radius: 999px;
+	background: rgba(128, 128, 128, 0.14);
+	color: inherit;
+}
+
+.dadm-search .dadm-search-input {
+	flex: 1;
+	min-width: 150px;
+	margin: 0;
+	padding: 0.45em 0;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+	color: inherit;
+	font: inherit;
+	font-size: 0.95em;
+	line-height: 1.2;
+}
+
+.dadm-search .dadm-search-input::-webkit-search-decoration,
+.dadm-search .dadm-search-input::-webkit-search-cancel-button {
+	-webkit-appearance: none;
+}
+
+.dadm-search .dadm-search-submit,
+.dadm-search .dadm-search-open {
+	appearance: none;
+	-webkit-appearance: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0;
+	border: 0;
+	cursor: pointer;
+	line-height: 1;
+}
+
+.dadm-search .dadm-search-submit {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border-radius: 50%;
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	font-size: 1em;
+}
+
+.dadm-search .dadm-search-submit:hover {
+	filter: brightness(1.08);
+}
+
+.dadm-search .dadm-search-open {
+	padding: 0.45em;
+	background: none;
+	color: inherit;
+	font-size: 1.15em;
+	border-radius: 6px;
+}
+
+.dadm-search-field:focus-within {
+	box-shadow: 0 0 0 2px var(--dadm-accent, #4338ca);
+}
+
+.dadm-search .dadm-search-open:focus-visible,
+.dadm-search .dadm-search-submit:focus-visible {
+	outline: 2px solid var(--dadm-accent, #4338ca);
+	outline-offset: 2px;
+}
+
+.dadm-search-expand .dadm-search-field {
+	display: none;
+}
+
+.dadm-search-expand.dadm-search-open .dadm-search-field {
+	display: flex;
+	position: absolute;
+	top: 100%;
+	right: 0;
+	z-index: 1001;
+	min-width: 280px;
+	margin-top: 8px;
+	padding: 6px 6px 6px 14px;
+	background: var(--dadm-panel-bg, #fff);
+	border-radius: var(--dadm-radius, 12px);
+	box-shadow: var(--dadm-shadow, 0 12px 32px rgba(15, 23, 42, 0.12));
+}
+
+.dadm-search-expand.dadm-search-open .dadm-search-results {
+	margin-top: 54px;
+}
+
+.dadm-search-results {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	z-index: 1002;
+	width: 100%;
+	min-width: min(300px, 100%);
+	margin-top: 8px;
+	overflow: hidden;
+	background: var(--dadm-panel-bg, #fff);
+	color: var(--dadm-panel-text, #1f2937);
+	border-radius: var(--dadm-radius, 12px);
+	box-shadow: var(--dadm-shadow, 0 12px 32px rgba(15, 23, 42, 0.12));
+	font-size: var(--dadm-font-size, 15px);
+	text-align: left;
+}
+
+.dadm-search-expand .dadm-search-results {
+	left: auto;
+	right: 0;
+}
+
+.dadm-search-results[hidden] {
+	display: none;
+}
+
+.dadm-sr-item {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 9px 14px;
+	color: inherit;
+	text-decoration: none;
+	line-height: 1.3;
+}
+
+.dadm-sr-item:hover,
+.dadm-sr-item.is-active {
+	background: var(--dadm-panel-hover, #f3f4f6);
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-sr-thumb {
+	flex: 0 0 40px;
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+	background: var(--dadm-panel-hover, #f3f4f6);
+	object-fit: cover;
+}
+
+.dadm-sr-title {
+	display: block;
+	font-weight: 600;
+	font-size: 0.95em;
+}
+
+.dadm-sr-meta {
+	display: block;
+	font-size: 0.78em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+.dadm-sr-empty,
+.dadm-sr-status {
+	margin: 0;
+	padding: 10px 14px;
+	font-size: 0.88em;
+	color: var(--dadm-panel-muted, #6b7280);
+}
+
+/* ------------------------------------------------------------------ */
+/* Plugin rendered horizontal bar                                      */
+/* ------------------------------------------------------------------ */
+.dadm-nav {
+	position: relative;
+	font-size: var(--dadm-font-size, 15px);
+	line-height: 1.3;
+}
+
+.dadm-menu.dadm-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 2px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	position: relative;
+}
+
+.dadm-bar li {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dadm-bar li.menu-item > a {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.6em 0.85em;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.6);
+	color: inherit;
+	text-decoration: none;
+	font-weight: 500;
+	line-height: 1.2;
+}
+
+.dadm-bar li.menu-item > a:hover {
+	background: rgba(128, 128, 128, 0.12);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-bar li.menu-item > a:focus-visible {
+	background: rgba(128, 128, 128, 0.12);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-bar li.menu-item > a:focus-visible {
+	box-shadow: 0 0 0 2px var(--dadm-accent, #4338ca);
+}
+
+.dadm-bar > li.current-menu-item > a,
+.dadm-bar > li.current-menu-ancestor > a,
+.dadm-bar > li.current-menu-parent > a {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-bar > li.dadm-type-search,
+.dadm-bar > li.dadm-type-content {
+	display: flex;
+	align-items: center;
+	padding: 0 0.4em;
+}
+
+.dadm-bar .dadm-toggle {
+	margin-left: -0.35em;
+	margin-right: 0.2em;
+}
+
+/* Standard dropdowns in the bar (desktop). */
+html.dadm-desktop .dadm-bar li > ul.sub-menu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	z-index: 1000;
+	min-width: 230px;
+	margin: 0;
+	padding: 8px;
+	list-style: none;
+	background: var(--dadm-panel-bg, #fff);
+	color: var(--dadm-panel-text, #1f2937);
+	border-radius: var(--dadm-radius, 12px);
+	box-shadow: var(--dadm-shadow, 0 12px 32px rgba(15, 23, 42, 0.12));
+	visibility: hidden;
+	opacity: 0;
+	transform: translateY(8px);
+	transition: opacity 0.18s ease, visibility 0.18s ease, transform 0.18s ease;
+	transition-delay: 0.15s;
+}
+
+html.dadm-desktop .dadm-bar li li > ul.sub-menu {
+	top: -8px;
+	left: 100%;
+	margin-left: 4px;
+}
+
+html.dadm-desktop .dadm-bar li.dadm-flip > ul.sub-menu {
+	left: auto;
+	right: 0;
+}
+
+html.dadm-desktop .dadm-bar li li.dadm-flip > ul.sub-menu {
+	left: auto;
+	right: 100%;
+	margin-left: 0;
+	margin-right: 4px;
+}
+
+html.dadm-desktop:not(.dadm-click):not(.dadm-nohover) .dadm-bar li:not(.dadm-mega):hover > ul.sub-menu,
+html.dadm-desktop .dadm-bar li.dadm-open > ul.sub-menu {
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	transition-delay: var(--dadm-hover-delay, 150ms);
+}
+
+html.dadm-desktop .dadm-bar li.dadm-open > ul.sub-menu {
+	transition-delay: 0s;
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li.menu-item > a {
+	display: flex;
+	align-items: center;
+	width: 100%;
+	padding: 0.5em 0.75em;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	color: var(--dadm-panel-text, #1f2937);
+	font-weight: 500;
+	white-space: nowrap;
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li.menu-item > a:hover {
+	background: var(--dadm-panel-hover, #f3f4f6);
+	color: var(--dadm-accent, #4338ca);
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li.menu-item > a:focus-visible {
+	background: var(--dadm-panel-hover, #f3f4f6);
+	color: var(--dadm-accent, #4338ca);
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li > .dadm-toggle {
+	position: absolute;
+	right: 8px;
+	top: 50%;
+	transform: translateY(-50%) rotate(-90deg);
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li.dadm-open > .dadm-toggle {
+	transform: translateY(-50%) rotate(-90deg);
+}
+
+/* The bar below the breakpoint: a stacked accordion. */
+html.dadm-mobile .dadm-menu.dadm-bar {
+	flex-direction: column;
+	align-items: stretch;
+	gap: 0;
+}
+
+html.dadm-mobile .dadm-bar li {
+	border-bottom: 1px solid rgba(128, 128, 128, 0.15);
+}
+
+html.dadm-mobile .dadm-bar li li {
+	border-bottom: 0;
+}
+
+html.dadm-mobile .dadm-bar li.menu-item > a {
+	display: flex;
+	width: 100%;
+	padding: 0.75em 0.5em;
+	border-radius: 0;
+}
+
+html.dadm-mobile .dadm-bar li > .dadm-toggle {
+	position: absolute;
+	right: 0.2em;
+	top: 0.45em;
+	width: 36px;
+	height: 36px;
+	margin: 0;
+	font-size: 1em;
+}
+
+html.dadm-mobile .dadm-bar li > .dadm-toggle .dadm-svg {
+	width: 1.2em;
+	height: 1.2em;
+}
+
+html.dadm-mobile .dadm-bar > li.dadm-type-search {
+	padding: 0.6em 0.5em;
+}
+
+html.dadm-mobile .dadm-bar .dadm-search,
+html.dadm-mobile .dadm-bar .dadm-search-field {
+	width: 100%;
+}
+
+/* ------------------------------------------------------------------ */
+/* Accordion menus: vertical layout, drawer, and the bar on mobile     */
+/* ------------------------------------------------------------------ */
+.dadm-menu.dadm-vertical {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: var(--dadm-font-size, 15px);
+}
+
+.dadm-vertical li {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dadm-vertical li.menu-item > a {
+	display: flex;
+	align-items: center;
+	padding: 0.55em 0.6em;
+	border-radius: calc(var(--dadm-radius, 12px) * 0.5);
+	color: inherit;
+	text-decoration: none;
+	font-weight: 500;
+}
+
+.dadm-vertical li.menu-item > a:hover {
+	background: rgba(128, 128, 128, 0.12);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-vertical li.menu-item > a:focus-visible {
+	background: rgba(128, 128, 128, 0.12);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-vertical li.current-menu-item > a {
+	color: var(--dadm-accent, #4338ca);
+}
+
+.dadm-vertical li > .dadm-toggle {
+	position: absolute;
+	right: 0.2em;
+	top: 0.3em;
+	width: 32px;
+	height: 32px;
+	margin: 0;
+}
+
+html.dadm-desktop .dadm-vertical ul.sub-menu,
+html.dadm-mobile .dadm-vertical ul.sub-menu,
+html.dadm-mobile .dadm-bar ul.sub-menu,
+html.dadm-desktop .dadm-drawer ul.sub-menu,
+html.dadm-mobile .dadm-drawer ul.sub-menu {
+	display: none;
+	position: static;
+	margin: 0 0 0.4em;
+	padding: 0 0 0 1em;
+	list-style: none;
+	background: none;
+	box-shadow: none;
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	min-width: 0;
+	width: auto;
+	border: 0;
+	transition: none;
+}
+
+html.dadm-desktop .dadm-vertical li.dadm-open > ul.sub-menu,
+html.dadm-mobile .dadm-vertical li.dadm-open > ul.sub-menu,
+html.dadm-mobile .dadm-bar li.dadm-open > ul.sub-menu,
+html.dadm-desktop .dadm-drawer li.dadm-open > ul.sub-menu,
+html.dadm-mobile .dadm-drawer li.dadm-open > ul.sub-menu {
+	display: block;
+}
+
+html.dadm-desktop .dadm-vertical li.dadm-mega > ul.sub-menu > li > ul.sub-menu,
+html.dadm-mobile .dadm-vertical li.dadm-mega > ul.sub-menu > li > ul.sub-menu,
+html.dadm-mobile .dadm-bar li.dadm-mega > ul.sub-menu > li > ul.sub-menu,
+html.dadm-desktop .dadm-drawer li.dadm-mega > ul.sub-menu > li > ul.sub-menu,
+html.dadm-mobile .dadm-drawer li.dadm-mega > ul.sub-menu > li > ul.sub-menu {
+	display: block;
+	padding-left: 0.6em;
+}
+
+.dadm-vertical ul.sub-menu li.menu-item > a,
+html.dadm-mobile .dadm-bar ul.sub-menu li.menu-item > a {
+	font-size: 0.95em;
+	font-weight: 400;
+}
+
+/* Mega columns inside accordions simply stack. */
+.dadm-vertical .dadm-col-title,
+.dadm-drawer .dadm-col-title,
+html.dadm-mobile .dadm-bar .dadm-col-title,
+.dadm-vertical li.dadm-mega > ul.sub-menu > li > a,
+.dadm-drawer li.dadm-mega > ul.sub-menu > li > a,
+html.dadm-mobile .dadm-bar li.dadm-mega > ul.sub-menu > li > a {
+	margin: 0.6em 0 0.3em;
+	padding: 0.3em 0.6em;
+	border-bottom: 0;
+	border-radius: 0;
+}
+
+.dadm-vertical .dadm-col-body,
+.dadm-drawer .dadm-col-body,
+html.dadm-mobile .dadm-bar .dadm-col-body {
+	padding: 0 0.6em 0.6em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Off-canvas drawer                                                   */
+/* ------------------------------------------------------------------ */
+body.dadm-oc-open {
+	overflow: hidden;
+}
+
+.dadm-oc-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 99998;
+	background: rgba(15, 23, 42, 0.55);
+	opacity: 0;
+	transition: opacity 0.25s ease;
+}
+
+.dadm-oc-backdrop[hidden] {
+	display: none;
+}
+
+.dadm-oc-backdrop.is-visible {
+	opacity: 1;
+}
+
+.dadm-offcanvas {
+	position: fixed;
+	top: 0;
+	bottom: 0;
+	z-index: 99999;
+	width: min(var(--dadm-drawer-width, 320px), 92vw);
+	display: flex;
+	background: var(--dadm-drawer-bg, #111827);
+	color: var(--dadm-drawer-text, #f9fafb);
+	box-shadow: 0 0 60px rgba(0, 0, 0, 0.35);
+	transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+	font-size: var(--dadm-font-size, 15px);
+	line-height: 1.4;
+}
+
+.dadm-offcanvas[hidden] {
+	display: none;
+}
+
+.dadm-offcanvas-right {
+	right: 0;
+	transform: translateX(100%);
+}
+
+.dadm-offcanvas-left {
+	left: 0;
+	transform: translateX(-100%);
+}
+
+.dadm-offcanvas.is-open {
+	transform: none;
+}
+
+.dadm-oc-panel {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	height: 100%;
+	padding: 16px 20px 24px;
+	box-sizing: border-box;
+	overflow-y: auto;
+	-webkit-overflow-scrolling: touch;
+	overscroll-behavior: contain;
+}
+
+.dadm-oc-head {
+	display: flex;
+	flex-direction: row-reverse;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.dadm-oc-close {
+	appearance: none;
+	-webkit-appearance: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba(128, 128, 128, 0.2);
+	color: inherit;
+	font-size: 20px;
+	cursor: pointer;
+}
+
+.dadm-oc-close:hover {
+	background: rgba(128, 128, 128, 0.3);
+}
+
+.dadm-oc-close:focus-visible {
+	outline: 2px solid var(--dadm-accent, #4338ca);
+	outline-offset: 2px;
+}
+
+.dadm-oc-brand {
+	display: flex;
+	align-items: center;
+	min-width: 0;
+}
+
+.dadm-oc-logo {
+	max-height: 40px;
+	width: auto;
+	display: block;
+}
+
+.dadm-oc-title {
+	font-weight: 700;
+	font-size: 1.15em;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.dadm-oc-search {
+	margin-bottom: 12px;
+}
+
+.dadm-oc-search .dadm-search {
+	display: block;
+}
+
+.dadm-oc-search .dadm-search-field {
+	width: 100%;
+	box-sizing: border-box;
+	background: rgba(128, 128, 128, 0.2);
+	color: inherit;
+}
+
+.dadm-oc-search .dadm-search-input::placeholder {
+	color: inherit;
+	opacity: 0.6;
+}
+
+.dadm-oc-search .dadm-search-results {
+	position: static;
+	width: auto;
+	min-width: 0;
+	margin-top: 8px;
+	background: rgba(128, 128, 128, 0.14);
+	color: inherit;
+	box-shadow: none;
+}
+
+.dadm-oc-search .dadm-sr-item:hover,
+.dadm-oc-search .dadm-sr-item.is-active {
+	background: rgba(128, 128, 128, 0.2);
+	color: inherit;
+}
+
+.dadm-oc-search .dadm-sr-meta,
+.dadm-oc-search .dadm-sr-empty,
+.dadm-oc-search .dadm-sr-status {
+	color: inherit;
+	opacity: 0.7;
+}
+
+.dadm-oc-nav {
+	flex: 1;
+}
+
+.dadm-menu.dadm-drawer {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dadm-drawer li {
+	position: relative;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.16);
+}
+
+.dadm-drawer li li {
+	border-bottom: 0;
+}
+
+.dadm-drawer li.menu-item > a {
+	display: flex;
+	align-items: center;
+	padding: 0.85em 0;
+	color: inherit;
+	text-decoration: none;
+	font-size: 1.05em;
+	font-weight: 500;
+	background: none;
+}
+
+.dadm-drawer li.menu-item > a:hover {
+	color: inherit;
+	opacity: 0.8;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-drawer li.menu-item > a:focus-visible {
+	color: inherit;
+	opacity: 0.8;
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-drawer li.menu-item > a:focus-visible {
+	box-shadow: 0 0 0 2px var(--dadm-accent, #4338ca);
+	border-radius: 6px;
+}
+
+.dadm-drawer li.menu-item-has-children > a {
+	padding-right: 48px;
+}
+
+.dadm-drawer li > .dadm-toggle {
+	position: absolute;
+	right: 0;
+	top: 0.55em;
+	width: 38px;
+	height: 38px;
+	margin: 0;
+	background: rgba(128, 128, 128, 0.16);
+	border-radius: 50%;
+	font-size: 1em;
+	opacity: 1;
+}
+
+.dadm-drawer li li > .dadm-toggle {
+	top: 0.3em;
+	width: 32px;
+	height: 32px;
+}
+
+.dadm-drawer ul.sub-menu li.menu-item > a {
+	padding: 0.6em 0;
+	font-size: 0.98em;
+	font-weight: 400;
+	opacity: 0.9;
+}
+
+.dadm-drawer .dadm-desc {
+	color: inherit;
+	opacity: 0.65;
+}
+
+.dadm-drawer .dadm-col-title,
+.dadm-drawer li.dadm-mega > ul.sub-menu > li > a {
+	color: inherit;
+	opacity: 0.6;
+}
+
+.dadm-drawer .dadm-products {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dadm-drawer .dadm-product-thumb,
+.dadm-drawer .dadm-post-thumb {
+	background: rgba(128, 128, 128, 0.16);
+}
+
+.dadm-drawer .dadm-product-price,
+.dadm-drawer .dadm-post-date {
+	color: inherit;
+	opacity: 0.65;
+}
+
+.dadm-drawer .dadm-account-inline,
+html.dadm-desktop .dadm-drawer ul.dadm-account-inline,
+html.dadm-mobile .dadm-drawer ul.dadm-account-inline {
+	color: inherit;
+	position: static;
+	margin: 0 0 0.4em;
+	padding: 0 0 0 1em;
+	background: none;
+	box-shadow: none;
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	min-width: 0;
+}
+
+.dadm-drawer .dadm-account-inline li > a {
+	color: inherit;
+	font-size: 0.95em;
+}
+
+.dadm-drawer .dadm-divider-line {
+	background: currentColor;
+}
+
+.dadm-drawer .dadm-cart-count {
+	margin-left: 0.5em;
+}
+
+.dadm-oc-foot {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: auto;
+	padding-top: 18px;
+}
+
+.dadm-oc-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	padding: 0.6em 1em;
+	border-radius: 999px;
+	background: rgba(128, 128, 128, 0.2);
+	color: inherit;
+	text-decoration: none;
+	font-weight: 600;
+}
+
+.dadm-oc-link:hover {
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+.dadm-oc-link:focus-visible {
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	outline: 2px solid transparent;
+	outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Burger button                                                       */
+/* ------------------------------------------------------------------ */
+.dadm-burger {
+	appearance: none;
+	-webkit-appearance: none;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.55em;
+	padding: 0.6em 1em;
+	border: 0;
+	border-radius: 999px;
+	background: var(--dadm-accent, #4338ca);
+	color: var(--dadm-accent-text, #fff);
+	font: inherit;
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+	transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.2s ease;
+}
+
+.dadm-burger:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 10px 24px rgba(15, 23, 42, 0.22);
+}
+
+.dadm-burger:focus-visible {
+	outline: 2px solid var(--dadm-accent, #4338ca);
+	outline-offset: 3px;
+}
+
+.dadm-burger-icon {
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 3px;
+	width: 18px;
+	height: 14px;
+}
+
+.dadm-burger-icon span {
+	display: block;
+	height: 2px;
+	border-radius: 2px;
+	background: currentColor;
+	transition: transform 0.2s ease, opacity 0.2s ease;
+	transform-origin: center;
+}
+
+.dadm-burger[aria-expanded="true"] .dadm-burger-icon span:nth-child(1) {
+	transform: translateY(5px) rotate(45deg);
+}
+
+.dadm-burger[aria-expanded="true"] .dadm-burger-icon span:nth-child(2) {
+	opacity: 0;
+}
+
+.dadm-burger[aria-expanded="true"] .dadm-burger-icon span:nth-child(3) {
+	transform: translateY(-5px) rotate(-45deg);
+}
+
+.dadm-burger-floating {
+	position: fixed;
+	z-index: 99990;
+}
+
+.dadm-burger-floating.dadm-pos-top-right {
+	top: calc(16px + var(--wp-admin--admin-bar--height, 0px));
+	right: 16px;
+}
+
+.dadm-burger-floating.dadm-pos-top-left {
+	top: calc(16px + var(--wp-admin--admin-bar--height, 0px));
+	left: 16px;
+}
+
+.dadm-burger-floating.dadm-pos-bottom-right {
+	bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+	right: calc(16px + env(safe-area-inset-right, 0px));
+}
+
+.dadm-burger-floating.dadm-pos-bottom-left {
+	bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+	left: calc(16px + env(safe-area-inset-left, 0px));
+}
+
+body.dadm-oc-open .dadm-burger-floating {
+	opacity: 0;
+	pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Sticky header                                                       */
+/* ------------------------------------------------------------------ */
+.dadm-stuck {
+	position: fixed !important;
+	top: var(--dadm-sticky-top, 0) !important;
+	left: 0 !important;
+	right: 0 !important;
+	width: auto !important;
+	z-index: 9999 !important;
+	transition: box-shadow 0.2s ease;
+}
+
+.dadm-stuck.dadm-shrink {
+	box-shadow: 0 6px 24px rgba(15, 23, 42, 0.12);
+}
+
+.dadm-sticky-placeholder {
+	display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Animation preferences                                               */
+/* ------------------------------------------------------------------ */
+body.dadm-anim-fade .dadm-menu ul.sub-menu,
+body.dadm-anim-fade .dadm-menu .dadm-panel {
+	transform: none;
+}
+
+body.dadm-anim-none .dadm-menu ul.sub-menu,
+body.dadm-anim-none .dadm-menu .dadm-panel,
+body.dadm-anim-none .dadm-arrow,
+body.dadm-anim-none .dadm-toggle {
+	transition: none;
+	transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.dadm-menu ul.sub-menu,
+	.dadm-menu .dadm-panel,
+	.dadm-arrow,
+	.dadm-toggle,
+	.dadm-burger,
+	.dadm-burger-icon span,
+	.dadm-product-thumb img,
+	.dadm-col-image img {
+		transition: none !important;
+	}
+
+	.dadm-menu ul.sub-menu,
+	.dadm-menu .dadm-panel {
+		transform: none !important;
+	}
+
+	.dadm-offcanvas,
+	.dadm-oc-backdrop {
+		transition: none !important;
+	}
+}
+
+/* ------------------------------------------------------------------ */
+/* 1.0.1 additions                                                     */
+/* ------------------------------------------------------------------ */
+.dadm-vertical li.menu-item > a:focus-visible {
+	box-shadow: 0 0 0 2px var(--dadm-accent, #4338ca);
+}
+
+/* Cart and account panels open inline below the breakpoint and in vertical lists. */
+html.dadm-mobile .dadm-bar li.dadm-open > .dadm-panel,
+html.dadm-mobile .dadm-vertical li.dadm-open > .dadm-panel,
+html.dadm-desktop .dadm-vertical li.dadm-open > .dadm-panel {
+	position: static;
+	visibility: visible;
+	opacity: 1;
+	transform: none;
+	box-shadow: none;
+	min-width: 0;
+	margin: 0 0 0.4em;
+	padding: 8px 0 0 1em;
+	background: none;
+	color: inherit;
+}
+
+/* Room for the toggle button next to long labels. */
+html.dadm-mobile .dadm-bar li.menu-item-has-children > a,
+html.dadm-mobile .dadm-bar li.dadm-has-panel > a,
+.dadm-vertical li.menu-item-has-children > a,
+.dadm-vertical li.dadm-has-panel > a {
+	padding-right: 44px;
+}
+
+html.dadm-desktop .dadm-bar ul.sub-menu li.menu-item-has-children > a {
+	padding-right: 40px;
+}
+
+.dadm-drawer li.dadm-has-panel > a {
+	padding-right: 48px;
+}
+
+.dadm-oc-backdrop {
+	touch-action: none;
+}
+
+@media print {
+	.dadm-burger-floating,
+	#dadm-offcanvas,
+	.dadm-oc-backdrop {
+		display: none !important;
+	}
+
+	.dadm-stuck {
+		position: static !important;
+	}
+}
